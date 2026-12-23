@@ -1,0 +1,514 @@
+.roboto-thin {
+  font-family: "Roboto", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+ a{
+    display: inline-block;
+    text-decoration: none !important;
+  }
+  
+  :root{
+    --bgcolor:#F8F9FA;
+    --linecolr:#00274f;
+    --yellcolor:#f77f0f;
+    --navbg:#033f63;
+    --blue:#0f6cbe;
+    --ash:#353535;
+  }
+  /*---------top----------------*/
+  .top{
+    background: var(--bgcolor);   
+  }
+  .top-items{
+    width:160px;
+    float:right;    
+  }
+  .top-items a, .user a{
+    font-family: "Roboto", sans-serif;
+    color:var(--linecolr);
+    font-size: 12px;
+    font-weight: bold;   
+  }
+  .user a i{
+    color: var(--yellcolor);
+    margin-right: 8px;
+  } 
+  
+  .top-items a i{
+    color:#fff;
+    padding-left:10px ;
+  }
+ /*----------nav--------------*/
+ .my-nav li a{
+   text-transform: uppercase;
+   font-family: "Roboto", sans-serif;
+   font-size: 14px;
+   font-weight: 600;
+   letter-spacing: 2px;
+   margin: 10px ;
+ }
+ 
+.navbar-brand img{
+  width:426px;
+}
+.dropdown-item{
+  margin: 0 !important;
+}
+.guarantee_img img{
+  width:300px;
+}
+.mob_img img{
+  display: none;
+}
+  /*-----------banner----------------*/  
+ 
+/*.banr {
+  position: relative;
+  background-color: white;
+  height: 90vh;
+  min-height: 25rem;
+  width: 100%;
+  overflow: hidden;
+}*/
+
+/*.banr video {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 0;
+  -ms-transform: translateX(-50%) translateY(-50%);
+  -moz-transform: translateX(-50%) translateY(-50%);
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+}
+
+.banr .container {
+  position: relative;
+  z-index: 2;
+}*/
+
+/*.banr .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}*/
+
+/* Media Query for devices withi coarse pointers and no hover functionality */
+
+/* This will use a fallback image instead of a video for devices that commonly do not support the HTML5 video element */
+
+/* @media (pointer: coarse) and (hover: none) {
+  header {
+    background: url('https://source.unsplash.com/XT5OInaElMw/1600x900') black no-repeat center center scroll;
+  }
+
+  header video {
+    display: none;
+  }
+}*/
+ /*---------------about------------------*/
+ .para{
+   font-family: "Noto Serif", serif;
+   color: var(--ash);
+   font-size: 14px;
+   line-height: 1.7;
+   text-align: justify;
+ }
+ .rotat{
+  background-image: url(../images/transparent.png);
+  background-position: center;
+  background-repeat: no-repeat;    
+ }
+.abt-image{
+  text-align: left;
+}  
+.abt-image img{
+  transform: translateX(130px);
+}
+.abt-details h1{  
+ color:#000;
+ font-family: "Noto Serif", serif;
+}
+.call{
+  width:350px;
+  transform: translate(-188px, -163px);  
+}
+/*---------------------modal--------------------------------------*/
+.fixe-butn{
+  display: inline-block;
+  text-decoration: none !important;
+  background-color: orange;
+  font-family: "Noto Serif", serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase; 
+  color:#fff !important;
+  padding: 10px ;
+  border-radius: 5px;  
+  outline: none;
+  border: none;
+}
+#cont-form input::placeholder{
+  font-style: italic;
+}
+.my-key{
+  display: inline-block;
+  text-decoration: none !important;
+  background-color: var(--redcolor) !important;
+  font-family:'Poppins', sans-serif;  
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase; 
+  color:#fff !important;
+  padding: 8px;
+  border-radius: 5px;
+}
+.modal-dialog{
+  background: #fff !important;
+}
+#cont-form label{
+  font-family:'Poppins', sans-serif;  
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase; 
+  color:#f77f0f;
+  margin: 10px 0;  
+}
+/*---------------services-------------------*/ 
+.serv{
+  background-image: url(../images/bg.png);
+  background-position: center;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  padding: 50px 0;  
+}
+
+.main-box {
+  background-color: #FFFFFF;
+  border-radius: 8px 8px 8px 8px;
+  overflow: hidden;
+  padding: 1.5em;  
+  box-shadow: 6px 6px 18px 0px rgba(0,0,0,0.3);
+  margin-bottom: 30px;
+  text-align: center;
+  height:230px;
+}
+.main-hd{
+  font-family: "Noto Serif", serif;
+  color: #000;
+  font-size: 30px;      
+}
+.head1{
+  font-family: "Roboto", sans-serif; 
+  color:var(--yellcolor);
+  font-size: 18px;   
+  margin: 15px 0;
+  text-align: center;
+}
+.key{
+  color:var(--yellcolor);
+}
+.icoimg img{
+  width:50%;
+} 
+/*-----------expertise----------------*/
+.expert{
+ /* background: #f3e7d7 var(--yellcolor);*/
+  padding: 30px 0;
+}
+.expertise{
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  height:433px;
+}
+.expert-img{
+  width: 100%;
+  text-align: center;
+}
+.expert-img img{
+  width: 35%;
+}
+#owl1 .item{
+  background: #fff;
+  border: 1px solid #ccc;
+  /*padding:10px;*/
+  height:433px;
+  border-radius: 10px;
+}
+#owl1 .item img{
+  height:100%;
+  border-radius: 10px;
+}
+/*---------------gemstones----------------------*/
+.stones{
+  background: var(--bgcolor);
+  padding: 40px 0;
+}
+.gem-img{
+  text-align: right;
+}
+.gem-img img{
+  width: 70%;
+}
+.gem p{
+  font-size: 35px;
+  font-family: "Noto Serif", serif; 
+}
+.gembtn{
+  background: var(--yellcolor);
+  color:#000 !important;
+  padding: 20px 50px;
+}
+/*---------------certifications---------------------*/
+.acknow{
+  margin-bottom: 30px;
+}
+.acknow img{
+  width:100%;
+}
+/*-----------footer-------------------*/
+.footer{
+  background:url(../images/footer.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 10px 0;
+}
+/*.foot-logo{
+  width:100%;
+  display: flex;
+  justify-content: space-between;
+}*/
+.foot-logo img{
+  width:100%;
+  /*margin: 10px;*/
+}
+.foot-list{
+  display: flex;
+  list-style: none; 
+  padding: 0;  
+}
+.foot-list li a {
+  font-size: 16px;
+  margin: 10px;
+  color: var(--yellcolor);
+  text-transform: uppercase;
+  font-family: "Noto Serif", serif; 
+}
+.foot-list li a i{
+  font-size: 30px;
+}
+.hello{
+  padding: 0;
+  list-style: none;
+}
+.hello li a{
+  font-family: "Noto Serif", serif; 
+  font-size: 13px;
+  color:var(--bgcolor);
+  display: flex;
+  margin: 5px 0;
+}
+.hello li a i{
+  color: var(--yellcolor);
+  margin-right: 8px;
+}
+#footerform input{
+  margin: 10px 0;
+}
+
+.con-details h3{
+  font-size: 18px;
+  color:var(--yellcolor);  
+  font-family: "Noto Serif", serif;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+/*lightbox*/
+
+
+/* The Modal (background) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  padding-top: 100px;
+  left: 0;
+  top: 0;
+  width: 80%;
+  height: 100%;
+  overflow: auto;
+  background-color: black;
+}
+
+/* Modal Content */
+.modal-content {
+  position: relative;
+  background: transparent !important;
+  margin: auto;
+  text-align: center;
+  padding: 0;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* The Close Button */
+.close {
+  color: white;
+  position: absolute;
+  top: 10px;
+  right: 25px;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #999;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Hide the slides by default */
+.mySlides {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Caption text */
+.caption-container {
+  text-align: center;
+  background-color: black;
+  padding: 2px 16px;
+  color: white;
+}
+
+img.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+img.hover-shadow {
+  transition: 0.3s;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/*///////////////services////////////////////////*/
+.bans{
+  position: relative;
+}
+.small{
+  position: absolute;
+  top:30%;  
+}
+.main-link{
+  font-size: 20px;
+  color:var(--yellcolor);
+}
+.link2{
+  font-size: 20px;
+  color:#fff;
+}
+.astro{
+  background-image: url(../images/services/lightbg.png);
+  background-position: center;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  padding: 50px 0;
+}  
+.box{
+  border: 3px solid var(--yellcolor);
+  border-radius: 10px ;
+  padding: 20px;
+  background: #fff;
+}
+.head2{
+  font-family: "Roboto", sans-serif; 
+  color:var(--yellcolor);
+  font-size: 18px; 
+  font-weight: 600;  
+  margin: 15px 0;
+}
+.listing{
+  list-style: none;
+  padding: 0;
+}
+.listing li{
+  font-size: 16px; 
+  margin: 5px 0; 
+}
+.listing li i{
+  color:var(--yellcolor);
+  margin-right: 10px;
+}
+.line{
+  color:var(--yellcolor);  
+  font-family: "Noto Serif", serif;
+  font-size: 16px;
+  font-weight: 600;
+}
+.tip-img{
+  width:100%;
+}
+.tip-img img{
+  border-radius: 10px;
+}
+/*/////////////stones/////////////////////*/

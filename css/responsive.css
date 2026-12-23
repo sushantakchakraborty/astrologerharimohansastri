@@ -1,0 +1,127 @@
+@media(max-width:1920px){
+    .col{
+        flex: 0 0 20% !important ;
+        max-width: 20% !important;
+        flex-wrap: nowrap;
+      }
+}
+@media(max-width:1440px){
+    
+    .head1 {        
+        font-size: 15px !important;       
+    }
+    .key{
+        font-size: 14px !important;
+    }
+    .main-box {        
+        padding: 1em !important;        
+        height: 205px !important;
+    }
+    .call {        
+        transform: translate(-153px, -126px) !important;
+    }
+}
+@media(max-width:1199px){
+    .col {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+}
+@media(max-width:991px){
+    .guarantee_img img{
+       display: none !important;
+      }
+      .mob_img img{
+        display: block !important;
+        width:250px !important;
+      }
+    .bann-details h1 { 
+        font-size: 30px !important;
+        line-height: 30px !important;      
+    }
+    .bann-details {        
+        left: 10% !important;        
+    }
+    
+    .top-items{
+        float: initial !important;
+        margin: auto !important;
+    }
+    .user{
+        float: initial !important;
+        text-align: center;
+    }
+    .call {
+        transform: translate(341px, -126px) !important;
+    }
+    .gem-img {
+        text-align: center !important;
+    }
+    
+}
+@media(max-width:768px){
+   
+    .icoimg img {
+        width: 30% !important;
+    }
+}
+@media(max-width:575px){
+    .abt-image img {
+        transform: translateX(54px) !important;
+    }
+    .head {
+        font-size: 24px !important;      
+    }
+    .navbar-brand img {
+        width: 200px !important; 
+    }
+    .bann-details h1 {
+        font-size: 24px !important;
+        line-height: 0px !important;
+    }
+    .bann-details h3 {       
+        font-size: 12px !important;
+        max-width: 330px !important;
+        line-height: 1.2 !important;        
+    }
+    .main-hd {        
+        font-size: 25px !important;       
+    }
+    .col {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+    .call {
+        transform: translate(59px, -23px) !important;
+    }
+    thead, td{
+        font-size: 12px !important;
+    }
+    .top-items{
+        width: 100px !important;
+    }
+    .navbar-brand img {
+        width: 361px !important;
+    }
+}
+@media(max-width:375px){
+    .navbar-brand img {
+        width: 320px !important;
+    }
+    .numbers {
+        width: 335px !important;
+    }
+    .top-items a {
+        padding: 0 !important; 
+    }
+}
+@media(max-width:320px){
+    
+    .bann-details h1 {
+        font-size: 18px !important;
+        margin-bottom: 10px !important;
+    }
+    .num h4, .num1 h4 {
+        font-size: 14px !important;
+    }
+}
